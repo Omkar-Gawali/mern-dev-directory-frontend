@@ -75,9 +75,9 @@ const DeveloperProfilePage = () => {
 
         <div className="row justify-content-center">
           <div className="col-lg-8 col-md-10">
-            <div className="card shadow-sm border-0">
+            <div className="card shadow-sm border border-danger">
               {/* Card header strip */}
-              <div className="card-header bg-white border-0 d-flex justify-content-between align-items-center pt-3 pb-2 px-4">
+              <div className="card-header bg-white border border-danger mb-4 d-flex justify-content-between align-items-center pt-3 pb-2 px-4">
                 <div>
                   <span className="badge bg-primary-subtle text-primary-emphasis border small">
                     {dev.role}
@@ -88,7 +88,7 @@ const DeveloperProfilePage = () => {
                 </span>
               </div>
 
-              <div className="card-body px-4 pb-4 pt-0">
+              <div className="card-body px-4 pb-4 pt-0 ">
                 <div className="row g-3 align-items-start border-bottom pb-3">
                   {/* Avatar */}
                   <div className="col-auto">
